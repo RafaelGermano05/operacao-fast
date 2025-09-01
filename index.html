@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operação FAST</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="shortcut icon" href="assets/7770260.png" type="image/x-icon">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <img class="fas fa-laptop" src="assets/7770260.png" style="width: 100px;"></img>
+            </div>
+            <h1>Troca de vendas</h1>
+            <p>Solicitação de troca de credenciamento no BI</p>
+        </header>
+        
+        <main class="main-content">
+            <form id="requestForm" class="request-form">
+                <h2>Nova Solicitação</h2>
+                
+                <div class="form-group">
+                    <label for="supervisor">Nome do Supervisor*</label>
+                    <input type="text" id="supervisor" name="supervisor" placeholder="Nome completo do supervisor" required>
+                    <div class="error-message" id="supervisor-error"></div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email do Solicitador*</label>
+                    <input type="email" id="email" name="email" placeholder="email@empresa.com" required>
+                    <div class="error-message" id="email-error"></div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="mes">Consultor responsável*</label>
+                    <input type="text" id="consultor" name="consultor" placeholder="Rafael Germano" required>
+                    <div class="error-message" id="consultor-error"></div>
+                </div>
+
+                <div class="form-group">
+                    <label for="mes">Mês da Venda</label>
+                    <input type="text" id="mes" name="mes" placeholder="Agosto" required>
+                    <div class="error-message" id="mes-error"></div>
+                </div>
+
+                <div class="form-group">
+                    <label for="mes">Nome Fantasia do Cliente</label>
+                    <input type="text" id="cliente" name="cliente" placeholder="Lava Jato do Daniel" required>
+                    <div class="error-message" id="cliente-error"></div>
+                </div>
+
+                <div class="form-group">
+                    <label for="mes">Cust ID - Cliente</label>
+                    <input type="text" id="cust" name="cust" placeholder="25815035612" required>
+                    <div class="error-message" id="cust-error"></div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="observacoes">Observações</label>
+                    <textarea id="observacoes" name="observacoes" placeholder="Informações adicionais sobre a solicitação (Detalhes da região e entrega)"></textarea>
+                </div>
+                
+                <button type="submit" class="submit-btn">
+                    <i class="fas fa-paper-plane"></i> Enviar Solicitação
+                </button>
+            </form>
+            
+            <div id="successMessage" class="success-message">
+                <i class="fas fa-check-circle"></i>
+                <h3>Solicitação registrada com sucesso!</h3>
+                <p id="success-details"></p>
+                <button id="newRequestBtn" class="new-transfer-btn">Nova Solicitação</button>
+            </div>
+        </main>
+        
+        <footer class="footer">
+            <p>Sistema desenvolvido por Rafael Germano <br>Controle Interno</p>
+        </footer>
+    </div>
+    
+    <script src="assets/script.js"></script>
+</body>
+</html>
